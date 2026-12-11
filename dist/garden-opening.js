@@ -16,7 +16,7 @@
    </defs>
    <image href="assets/palace-door-optimized.jpg" width="1152" height="2048" preserveAspectRatio="none" mask="url(#door-aperture)"/>
   </svg>
-  <button class="door-tap-trigger" type="button" aria-label="Tap to open the palace doors and view Kenish and Palak's wedding invitation">
+  <button class="door-tap-trigger" type="button" aria-label="Tap to open the palace doors and view Palak and Kenish's wedding invitation">
    <span class="door-tap-pill"><i>✧</i><span>TAP TO OPEN</span><i>✧</i></span>
   </button>
  `;
